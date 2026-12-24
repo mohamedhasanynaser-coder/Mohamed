@@ -1,0 +1,6 @@
+{
+  "name": "ميزان العلف",
+  "description": "حاسبة دقيقة لتركيب الأعلاف وحساب نسب البروتين والألياف والطاقة والدهون والمعادن بالمتوسط الموزون",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
